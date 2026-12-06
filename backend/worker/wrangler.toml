@@ -1,0 +1,10 @@
+# Cloudflare Workers 配置（免费额度：每天 10 万次请求）
+name = "neonmolt-backend"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+# D1 数据库：先在 Cloudflare 控制台创建 D1，把 database_id 换成你自己的
+[[d1_databases]]
+binding = "DB"
+database_name = "neonmolt"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
