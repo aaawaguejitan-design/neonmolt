@@ -6,6 +6,12 @@
 
 A neon survivor-like browser game built with vanilla JS + Canvas, with an optional Cloudflare Workers + D1 leaderboard backend. Single-file build, zh/en i18n, 5 Playwright tests.
 
+## 实机演示
+
+![实机画面](assets/real-play/poster.jpg)
+
+18 秒实机录屏（1080×2400，30fps，带音效）：见 [v1.0.0 Release](https://github.com/aaawaguejitan-design/neonmolt/releases/tag/v1.0.0) 的 `neonmolt-gameplay-1080x2400.mp4`。
+
 ## 玩法
 
 - 一根摇杆走位，武器自动攻击；击杀掉经验，靠近自动拾取
