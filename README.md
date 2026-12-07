@@ -67,6 +67,10 @@ python3 tests/测试-经济实测.py
 - CrazyGames 广告 SDK（Full Integration）尚未接入，当前是 **Basic Launch** 形态：无广告、localStorage 存档；上架判断与素材清单见 [`docs/上架准备-CrazyGames.md`](docs/上架准备-CrazyGames.md)
 - 角色立绘与商店素材为个人创作，转载 / 商用前请先确认授权
 
+## 更新记录
+
+- **v1.0.0（2026-12-05）首个公开版**：修新手引导崩溃、补商店封面与预告片、中英双语、Cloudflare Worker + D1 排行榜。详见 [CHANGELOG.md](CHANGELOG.md)。
+
 ## 更多作品
 
 [BOM Master](https://github.com/aaawaguejitan-design/bom-master) ·
