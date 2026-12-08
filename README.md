@@ -8,7 +8,7 @@ A neon survivor-like browser game built with vanilla JS + Canvas, with an option
 
 ## 实机演示
 
-![实机画面](assets/real-play/poster.jpg)
+![实机演示（3 秒循环，完整版见 Release）](assets/real-play/neonmolt-preview.webp)
 
 18 秒实机录屏（1080×2400，30fps，带音效）：见 [v1.0.0 Release](https://github.com/aaawaguejitan-design/neonmolt/releases/tag/v1.0.0) 的 `neonmolt-gameplay-1080x2400.mp4`。
 
